@@ -5,8 +5,16 @@ The integration does not read these files; they are kept as a reference for the 
 
 | File | Firmware | Fetched |
 |---|---|---|
+| [`swagger-4.14.2.json`](swagger-4.14.2.json) | 4.14.2 (revision 2ccd7e294) | 2026-11-19 |
 | [`swagger-4.10.3.json`](swagger-4.10.3.json) | 4.10.3 (revision 5bf98996f) | 2026-10-30 |
 | [`swagger-2025-07-21.json`](swagger-2025-07-21.json) | ≤ 4.2.7 (the charger ran 4.2.7 until 30 Oct 2026; the exact version in July 2025 was not recorded) | 2025-07-21 |
+
+## Changes in 4.14.2
+
+Added:
+- `GET /config/groupkey` — fetch the group access key.
+
+Nothing was removed, and no other path or method changed from 4.10.3.
 
 ## Changes in 4.10.3
 
